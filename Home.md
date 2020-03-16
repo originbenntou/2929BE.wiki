@@ -13,11 +13,19 @@
 - [ ] DB設計
 - [ ] APIスキーマ設計
 
+### ■インプット
+
+- [ ] GraphQL
+- [ ] Federation
+- [ ] Go
+
 ### ■実装フェーズ
 
 - [ ] ローカル開発環境
+    - docker-compose（一旦）
 - [ ] CI/CD設定
     - GithubActions
+- [ ] k8s環境整備
 
 ### ■インフラ整備
 
