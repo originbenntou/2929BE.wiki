@@ -1,1 +1,15 @@
-Welcome to the 2929 wiki!
+# Welcome to the 2929 wiki!
+
+## TODO
+
+### ■設計フェーズ
+
+- [ ]インフラアーキテクチャ
+
+- WBS最新化
+- 機能設計
+- 詳細設計
+- DB設計
+- APIスキーマ設計
+
+### ■実装フェーズ
