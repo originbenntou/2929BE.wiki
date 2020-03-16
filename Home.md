@@ -16,7 +16,8 @@
 ### ■実装フェーズ
 
 - [ ] ローカル開発環境
-- [ ] GithubActions設定
+- [ ] CI/CD設定
+    - GithubActions
 
 ### ■インフラ整備
 
@@ -26,3 +27,5 @@
     - ReadOnly
 - [ ] DEV環境構築
 - [ ] PRD環境構築
+- [ ] IaC
+    - Terraform
