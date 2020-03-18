@@ -32,8 +32,8 @@
         - 登録リスト
     - データ洗い出し
         - 認証
-　　　　     - request)Email,Password
-         　 - response)ログインtoken,再登録token
+            - request)Email,Password
+            - response)ログインtoken,再登録token
         - アルゴリズム
             - request)トレンドキーワード,token
             - response)???
