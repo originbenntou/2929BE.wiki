@@ -60,7 +60,7 @@
 - [ ] GraphQL
     - スキーマについて
     - gqlgenについて
-- [ ] Federation
+- [ ] Federation(nautilus/gateway)
 - [ ] Go
 
 ### ■開発環境整備
