@@ -2,6 +2,11 @@
 
 ## ディレクトリ構成
 
+### ■エントリポイント
+
+
+### ■マイクローサビス
+
 ```
 ./
 ├── account
@@ -49,7 +54,7 @@
 │   │   │   └── usecase_container.go
 │   │   ├── handler_registry.go
 │   │   └── registry.go
-
+...
 proto
 └── account
     ├── user.proto
